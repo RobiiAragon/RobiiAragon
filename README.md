@@ -17,7 +17,7 @@ Software Engineer and B.Eng. candidate in **Virtual Environments and Digital Bus
 ### 🎯 What I Bring to a Team
 
 - **Product delivery** — Lead Programmer on a generative-AI hiring SaaS for a restaurant chain (TypeScript · React · Supabase).
-- **Private, on-device AI** — ML pipelines that run locally (ONNX Runtime, Core ML, Qualcomm QNN, local LLMs), so data does not have to leave the device or the company network. See the [On-Device AI Series](#-on-device-ai-series).
+- **Private, on-device AI** — ML pipelines and agents that run locally (ONNX Runtime, Core ML, Qualcomm QNN, MLX, local LLMs), so data does not have to leave the device or the company network. See [Dex](https://github.com/RobiiAragon/Dex-Harness) and the [On-Device AI Series](#-on-device-ai-series).
 - **Native performance on Apple silicon** — Swift, Metal and ScreenCaptureKit apps built for real-time workloads.
 - **Systems fundamentals** — Linux, networking (CCNA Essentials) and low-level C / ARM64 work.
 - **Bilingual communication** — Spanish (native) and English (B1); most of my projects are documented in both.
@@ -26,6 +26,7 @@ Software Engineer and B.Eng. candidate in **Virtual Environments and Digital Bus
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| <a href="https://github.com/RobiiAragon/Dex-Harness" target="_blank" rel="noopener noreferrer"><strong>Dex</strong></a> | Local-first AI agent for Apple silicon (CLI + desktop app): runs its own MLX/GGUF models sized to the Mac's RAM, plus image, voice, music and text-to-3D studios. No cloud, no LM Studio. | Rust · Tauri 2 · MLX · llama.cpp |
 | <a href="https://yoby-five.vercel.app" target="_blank" rel="noopener noreferrer"><strong>Yoby / BajaPoke</strong></a> | Job board and candidate evaluation SaaS powered by generative AI for a restaurant chain. | TypeScript · React · Supabase |
 | <a href="https://github.com/RobiiAragon/Forma" target="_blank" rel="noopener noreferrer"><strong>Forma</strong></a> | Local 3D scanning studio for iPhone, iPad, and Mac: LiDAR, photogrammetry, and Gaussian Splatting, 100% on-device. | Swift · ARKit · Metal · Core ML |
 | <a href="https://github.com/RobiiAragon/Royale-Local" target="_blank" rel="noopener noreferrer"><strong>Royale Local</strong></a> | Real-time local game agent for macOS: native screen capture, on-device ONNX vision, and tactical planner. No cloud, no API keys. | Swift · Node · ONNX |
@@ -51,15 +52,15 @@ Five public ML repos that run on the device, with no cloud. Each one uses ONNX R
 
 | Area | Tools |
 | :-- | :-- |
-| **AI / ML** | ONNX Runtime (CPU · CoreML · QNN · NNAPI · CUDA) · INT8 / W8A16 quantization · PyTorch · Transformers · scikit-learn · RAG · llama.cpp · Ollama · Core ML · Python |
-| **Apple platforms** | Swift · AppKit · ARKit · RealityKit · Metal · ScreenCaptureKit · Xcode |
+| **AI / ML** | MLX · ONNX Runtime (CPU · CoreML · QNN · NNAPI · CUDA) · INT8 / W8A16 quantization · PyTorch · Transformers · scikit-learn · RAG · llama.cpp · Ollama · Core ML · Python |
+| **Apple platforms** | Swift · Tauri · AppKit · ARKit · RealityKit · Metal · ScreenCaptureKit · Xcode |
 | **Web & SaaS** | TypeScript · React · Node.js · Supabase · Laravel · PHP · MySQL |
 | **Games & XR** | Unity · C# · VR |
-| **Systems** | C · C++ · ARM64 · Linux · Git · networking |
+| **Systems** | Rust · tokio · C · C++ · ARM64 · Linux · Git · networking |
 | **Other** | Java · Kotlin · .NET |
 
 <p>
-  <img alt="Stack" src="https://skillicons.dev/icons?i=ts,react,nodejs,python,swift,cs,cpp,kotlin,dotnet,unity,laravel,php,supabase,java,mysql,git,linux&perline=9">
+  <img alt="Stack" src="https://skillicons.dev/icons?i=ts,react,nodejs,python,rust,swift,cs,cpp,kotlin,dotnet,unity,laravel,php,supabase,java,mysql,git,linux&perline=9">
 </p>
 
 **Certifications:** CCNA Essentials · NDG Linux Essentials · C++ Essentials
