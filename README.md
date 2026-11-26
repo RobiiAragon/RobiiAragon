@@ -1,5 +1,5 @@
 <a href="https://robiiaragon.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
-  <img alt="Jesús Aragón — macOS terminal with fastfetch" src="https://raw.githubusercontent.com/RobiiAragon/RobiiAragon/main/profile.svg?v=3">
+  <img alt="Jesús Aragón — macOS terminal with fastfetch" src="https://raw.githubusercontent.com/RobiiAragon/RobiiAragon/main/profile.svg?v=4">
 </a>
 
 <p align="center">
